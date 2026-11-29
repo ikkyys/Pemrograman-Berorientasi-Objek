@@ -1,71 +1,82 @@
 
 # Pemrograman Berorientasi Objek
 
-Repository ini berisi tugas dan latihan mata kuliah **Pemrograman Berorientasi Objek (PBO)** menggunakan bahasa pemrograman **Java**. Pengerjaan dilakukan secara bertahap mengikuti materi dan modul yang diberikan pada setiap pertemuan.
+Repository ini berisi kumpulan tugas, latihan, quiz, dan dokumentasi pembelajaran mata kuliah **Pemrograman Berorientasi Objek (PBO)** menggunakan bahasa pemrograman Java.
+
+Seluruh pengerjaan disusun berdasarkan materi modul perkuliahan dan dikerjakan secara bertahap pada setiap pertemuan.
 
 ## Identitas
 
 - **Nama:** Muhamad Rizky Khairussalam
 - **Mata Kuliah:** Pemrograman Berorientasi Objek
 - **Bahasa Pemrograman:** Java
+- **Tools:** Visual Studio Code, NetBeans, dan JDK
 
----
+## Struktur Repository
+
+```text
+Pemrograman-Berorientasi-Objek/
+│
+├── docs/
+│   └── Dokumentasi pendukung
+│
+├── Project/
+│   └── Project mata kuliah
+│
+├── Quiz/
+│   └── Kumpulan quiz
+│
+├── src/
+│   ├── Pertemuan 1/
+│   ├── Pertemuan 2/
+│   │   ├── quiz/
+│   │   ├── README.md
+│   │   └── Week 2 - Tipe Data, Variabel, Method ...
+│   │
+│   ├── Pertemuan 3/
+│   ├── Pertemuan 4/
+│   ├── Pertemuan 5/
+│   ├── Pertemuan 6/
+│   ├── Pertemuan 7/
+│   ├── Pertemuan 8/
+│   └── Pertemuan 9/
+│
+└── README.md
+```
+
+## Daftar Materi Perkuliahan
+
+| Pertemuan | Materi |
+|---|---|
+| Week 2 | Data Type, Variable, Method, and Expression |
+| Week 3 | Control Statement |
+| Week 4 | Function and Parameter |
+| Week 5–6 | Encapsulation |
+| Week 7 | Memory Management |
+| Week 8–9 | Inheritance |
 
 ## Week 2 - Data Type, Variable, Method, and Expression
 
-Pada pertemuan kedua, materi yang dipelajari meliputi:
-
-- Data Type
-- Variable
-- Method
-- Statement and Expression
-- Operator
-- Input and Output
-- Math Method
+Pada pertemuan kedua, dilakukan latihan dan quiz mengenai penggunaan tipe data, variabel, method, serta ekspresi dalam bahasa pemrograman Java.
 
 ### Quiz: Menghitung Volume Tabung
 
-Pada quiz Week 2, dibuat program sederhana untuk menghitung volume tabung berdasarkan jari-jari dan tinggi yang dimasukkan oleh pengguna.
+Program ini digunakan untuk menghitung volume tabung berdasarkan jari-jari dan tinggi yang dimasukkan oleh pengguna.
 
-**Rumus Volume Tabung:**
+**Rumus:**
 
 V = π × r² × t
 
-Keterangan:
-- V = Volume tabung
-- r = Jari-jari tabung
-- t = Tinggi tabung
-- π = Konstanta pi
+**Materi yang diterapkan:**
+- Data Type menggunakan `double`.
+- Variable untuk menyimpan jari-jari, tinggi, dan volume.
+- Input menggunakan `Scanner`.
+- Ekspresi matematika menggunakan operator aritmatika.
+- `Math.PI` untuk nilai konstanta pi.
+- `Math.pow()` untuk menghitung pangkat.
+- Output menggunakan `System.out.println()`.
 
-### Source Code
-
-```java
-import java.util.Scanner;
-
-public class QuizWeek2 {
-
-    public static void main(String[] args) {
-
-        Scanner input = new Scanner(System.in);
-
-        double r, t, volume;
-
-        System.out.print("Masukkan jari-jari tabung: ");
-        r = input.nextDouble();
-
-        System.out.print("Masukkan tinggi tabung: ");
-        t = input.nextDouble();
-
-        volume = Math.PI * Math.pow(r, 2) * t;
-
-        System.out.println("Volume tabung = " + volume);
-
-        input.close();
-    }
-}
-```
-
-### Contoh Input dan Output
+**Contoh Output:**
 
 ```text
 Masukkan jari-jari tabung: 6
@@ -73,57 +84,18 @@ Masukkan tinggi tabung: 10
 Volume tabung = 1130.9733552923256
 ```
 
-### Penjelasan Program
+File source code dan laporan Week 2 dapat ditemukan di:
 
-Program ini digunakan untuk menghitung volume tabung berdasarkan jari-jari dan tinggi yang dimasukkan oleh pengguna.
+`src/Pertemuan 2/`
 
-Program menggunakan `Scanner` untuk menerima input. Variabel `r`, `t`, dan `volume` menggunakan tipe data `double` agar dapat menyimpan angka desimal.
+## Catatan
 
-Perhitungan volume menggunakan rumus π × r² × t. `Math.PI` digunakan untuk mendapatkan nilai pi, sedangkan `Math.pow()` digunakan untuk menghitung jari-jari pangkat dua.
-
-Hasil perhitungan kemudian ditampilkan menggunakan `System.out.println()`.
-
-### Materi yang Diterapkan
-
-| Materi | Penerapan |
-|---|---|
-| Data Type | `double` |
-| Variable | `r`, `t`, `volume` |
-| Method | `main()` |
-| Input | `Scanner` |
-| Expression | Rumus volume tabung |
-| Math Method | `Math.PI`, `Math.pow()` |
-| Output | `System.out.println()` |
+- Setiap pertemuan memiliki folder tersendiri.
+- Source code dibuat menggunakan bahasa pemrograman Java.
+- Pengerjaan mengikuti materi yang telah diberikan dalam modul.
+- Quiz dan laporan disimpan sebagai dokumentasi tugas setiap pertemuan.
+- Repository akan diperbarui seiring dengan penyelesaian materi dan tugas berikutnya.
 
 ---
 
-## Struktur Repository
-
-```text
-Pemrograman-Berorientasi-Objek/
-│
-├── Quiz/
-│   └── QuizWeek2.java
-│
-├── docs/
-│   └── Laporan Week 2
-│
-├── src/
-│
-└── README.md
-```
-
-## Cara Menjalankan Program
-
-Pastikan Java Development Kit (JDK) sudah terpasang.
-
-Buka terminal pada folder tempat file `QuizWeek2.java` disimpan, kemudian jalankan:
-
-```bash
-javac QuizWeek2.java
-java QuizWeek2
-```
-
----
-
-**Repository ini digunakan sebagai dokumentasi proses pembelajaran dan pengerjaan tugas mata kuliah Pemrograman Berorientasi Objek.**
+**Pemrograman Berorientasi Objek - Java Learning Repository**

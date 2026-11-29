@@ -44,17 +44,6 @@ Pemrograman-Berorientasi-Objek/
 └── README.md
 ```
 
-## Daftar Materi Perkuliahan
-
-| Pertemuan | Materi |
-|---|---|
-| Week 2 | Data Type, Variable, Method, and Expression |
-| Week 3 | Control Statement |
-| Week 4 | Function and Parameter |
-| Week 5–6 | Encapsulation |
-| Week 7 | Memory Management |
-| Week 8–9 | Inheritance |
-
 ## Week 2 - Data Type, Variable, Method, and Expression
 
 Pada pertemuan kedua, dilakukan latihan dan quiz mengenai penggunaan tipe data, variabel, method, serta ekspresi dalam bahasa pemrograman Java.
@@ -84,17 +73,12 @@ Masukkan tinggi tabung: 10
 Volume tabung = 1130.9733552923256
 ```
 
-File source code dan laporan Week 2 dapat ditemukan di:
-
-`src/Pertemuan 2/`
-
 ## Catatan
 
 - Setiap pertemuan memiliki folder tersendiri.
 - Source code dibuat menggunakan bahasa pemrograman Java.
 - Pengerjaan mengikuti materi yang telah diberikan dalam modul.
 - Quiz dan laporan disimpan sebagai dokumentasi tugas setiap pertemuan.
-- Repository akan diperbarui seiring dengan penyelesaian materi dan tugas berikutnya.
 
 ---
 
